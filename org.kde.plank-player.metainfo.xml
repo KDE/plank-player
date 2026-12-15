@@ -39,6 +39,7 @@
   <name xml:lang="tr">Plank Oynatıcı</name>
   <name xml:lang="ug">Plank ياڭراتقۇچ</name>
   <name xml:lang="uk">Програвач Plank</name>
+  <name xml:lang="uz">Plank Player</name>
   <name xml:lang="zh-CN">Plank 媒体播放器</name>
   <name xml:lang="zh-TW">Plank 播放器</name>
   <url type="homepage">https://invent.kde.org/plasma/plank-player</url>
@@ -74,6 +75,7 @@
   <summary xml:lang="tr">Plasma Büyükekran için ortam oynatıcısı</summary>
   <summary xml:lang="ug">Plasma چوڭ ئېكراننىڭ كۆپ ۋاسىتە ياڭراتقۇچى</summary>
   <summary xml:lang="uk">Мультимедійний програвач для Plasma Bigscreen</summary>
+  <summary xml:lang="uz">Plasma Bigscreen uçun multimedia pleyeri</summary>
   <summary xml:lang="zh-CN">Plasma 大屏幕的多媒体播放器</summary>
   <summary xml:lang="zh-TW">《Plasma 大螢幕》用的多媒體播放器</summary>
   <metadata_license>CC0-1.0</metadata_license>
@@ -129,6 +131,7 @@
     <p xml:lang="tr">Plasma Büyükekran üzerinde, yerel dosyalarınızı oynatmak için yalnızca bir uzaktan kumanda ile dolaşıma izin veren bir ortam oynatıcısı</p>
     <p xml:lang="ug">Plasma چوڭ ئېكرانىدا يەرلىك كۆپ ۋاسىتە مەزمۇنىنى ياڭرىتىشقا ئىشلىتىلىدىغان ياڭراتقۇچ، پەقەت تىزگىنەك بولسىلا كۇپايە</p>
     <p xml:lang="uk">Мультимедійний програвач для відтворення файлів у Plasma Bigscreen, для керування яким достатньо пристрою дистанційного керування</p>
+    <p xml:lang="uz">Plasma Bigscreen’da mahalliy fayllarni faqat pult yordamida boşqarib ijro etiş uçun multimedia pleyeri</p>
     <p xml:lang="zh-CN">用于在 Plasma 大屏幕上播放本地多媒体内容的播放器，只需遥控器即可控制</p>
     <p xml:lang="zh-TW">在 Plasma 大螢幕上播放本機檔案用的多媒體播放器，僅需遙控器即可操控</p>
   </description>
@@ -180,6 +183,7 @@
       <caption xml:lang="tr">Plank Oynatıcı</caption>
       <caption xml:lang="ug">Plank ياڭراتقۇچ</caption>
       <caption xml:lang="uk">Програвач Plank</caption>
+      <caption xml:lang="uz">Plank Player</caption>
       <caption xml:lang="zh-CN">Plank 媒体播放器</caption>
       <caption xml:lang="zh-TW">Plank 播放器</caption>
       <image>https://cdn.kde.org/screenshots/plank-player/plank-player.png</image>
