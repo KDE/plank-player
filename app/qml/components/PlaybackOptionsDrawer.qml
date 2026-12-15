@@ -143,6 +143,11 @@ BigscreenUI.ContextDrawer {
     content: ListView {
         id: optionList
 
+        leftMargin: Kirigami.Units.gridUnit
+        rightMargin: Kirigami.Units.gridUnit
+        topMargin: Kirigami.Units.largeSpacing
+        bottomMargin: Kirigami.Units.largeSpacing
+
         clip: true
         spacing: Kirigami.Units.smallSpacing
         keyNavigationEnabled: true
@@ -154,7 +159,7 @@ BigscreenUI.ContextDrawer {
             required property var modelData
             required property int index
 
-            width: ListView.view.width
+            width: ListView.view.width - ListView.view.leftMargin - ListView.view.rightMargin
             text: modelData.text
             textItem.wrapMode: Text.Wrap
             textItem.maximumLineCount: root.section === PlaybackOptionsDrawer.AudioTrack || root.section === PlaybackOptionsDrawer.Subtitles ? 2 : 1

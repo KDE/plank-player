@@ -66,7 +66,12 @@ BigscreenUI.Dialog {
             id: placesList
 
             Layout.fillWidth: true
-            implicitHeight: Math.min(contentHeight, Math.round((root.parent?.height ?? 0) * 0.6))
+
+            leftMargin: Kirigami.Units.gridUnit
+            rightMargin: Kirigami.Units.gridUnit
+            topMargin: Kirigami.Units.largeSpacing
+            bottomMargin: Kirigami.Units.largeSpacing
+            implicitHeight: Math.min(contentHeight + topMargin + bottomMargin, Math.round((root.parent?.height ?? 0) * 0.6))
             visible: !root.__typingPath
 
             clip: true
@@ -74,8 +79,8 @@ BigscreenUI.Dialog {
             keyNavigationEnabled: true
             boundsBehavior: Flickable.StopAtBounds
             highlightRangeMode: ListView.ApplyRange
-            preferredHighlightBegin: 0
-            preferredHighlightEnd: height
+            preferredHighlightBegin: topMargin
+            preferredHighlightEnd: height - bottomMargin
             highlightMoveDuration: Kirigami.Units.longDuration
 
             model: [...root.places, { name: i18n("Type a folder…"), icon: "folder-open" }]
@@ -86,7 +91,7 @@ BigscreenUI.Dialog {
 
                 readonly property bool isPlace: index < root.places.length
 
-                width: ListView.view.width
+                width: ListView.view.width - ListView.view.leftMargin - ListView.view.rightMargin
                 text: modelData.name
                 description: isPlace ? MediaFiles.displayPath(modelData.url) : ""
                 icon.name: modelData.icon
