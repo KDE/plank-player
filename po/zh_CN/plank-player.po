@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-23 00:51+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2024-04-23 19:31\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -86,18 +86,18 @@ msgctxt "@title:window"
 msgid "Locations"
 msgstr "位置"
 
-#: app/qml/components/LocationsDialog.qml:81
+#: app/qml/components/LocationsDialog.qml:86
 #, kde-format
 msgid "Type a folder…"
 msgstr "输入文件夹…"
 
-#: app/qml/components/LocationsDialog.qml:109
+#: app/qml/components/LocationsDialog.qml:114
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Such as ~/Videos"
 msgstr "例如 ~/Videos"
 
-#: app/qml/components/LocationsDialog.qml:134
+#: app/qml/components/LocationsDialog.qml:139
 #, kde-format
 msgid "There's no folder at %1"
 msgstr "%1 的位置没有文件夹"

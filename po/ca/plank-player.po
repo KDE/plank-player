@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-player\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-23 00:51+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2026-10-23 10:52+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -88,18 +88,18 @@ msgctxt "@title:window"
 msgid "Locations"
 msgstr "Ubicacions"
 
-#: app/qml/components/LocationsDialog.qml:81
+#: app/qml/components/LocationsDialog.qml:86
 #, kde-format
 msgid "Type a folder…"
 msgstr "Teclegeu una carpeta…"
 
-#: app/qml/components/LocationsDialog.qml:109
+#: app/qml/components/LocationsDialog.qml:114
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Such as ~/Videos"
 msgstr "Com ~/Vídeos"
 
-#: app/qml/components/LocationsDialog.qml:134
+#: app/qml/components/LocationsDialog.qml:139
 #, kde-format
 msgid "There's no folder at %1"
 msgstr "No hi ha cap carpeta a %1"

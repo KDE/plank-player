@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-player\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-23 00:51+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2026-10-21 12:19+0200\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -87,18 +87,18 @@ msgctxt "@title:window"
 msgid "Locations"
 msgstr "Umístění"
 
-#: app/qml/components/LocationsDialog.qml:81
+#: app/qml/components/LocationsDialog.qml:86
 #, kde-format
 msgid "Type a folder…"
 msgstr "Zadat složku…"
 
-#: app/qml/components/LocationsDialog.qml:109
+#: app/qml/components/LocationsDialog.qml:114
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Such as ~/Videos"
 msgstr "Například ~/Videa"
 
-#: app/qml/components/LocationsDialog.qml:134
+#: app/qml/components/LocationsDialog.qml:139
 #, kde-format
 msgid "There's no folder at %1"
 msgstr "V %1 není žádná složka"

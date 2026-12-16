@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plank-player\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-23 00:51+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2022-09-12 22:11-0700\n"
 "Last-Translator: Japanese KDE translation team <kde-jp@kde.org>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -83,18 +83,18 @@ msgctxt "@title:window"
 msgid "Locations"
 msgstr ""
 
-#: app/qml/components/LocationsDialog.qml:81
+#: app/qml/components/LocationsDialog.qml:86
 #, kde-format
 msgid "Type a folder…"
 msgstr ""
 
-#: app/qml/components/LocationsDialog.qml:109
+#: app/qml/components/LocationsDialog.qml:114
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Such as ~/Videos"
 msgstr ""
 
-#: app/qml/components/LocationsDialog.qml:134
+#: app/qml/components/LocationsDialog.qml:139
 #, kde-format
 msgid "There's no folder at %1"
 msgstr ""
