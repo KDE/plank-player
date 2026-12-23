@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plank-player package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plank-player\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:06+0000\n"
-"PO-Revision-Date: 2024-12-19 09:19+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -21,388 +22,387 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr ""
+msgstr "Rihards Priedītis"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr ""
+msgstr "rprieditis@gmail.com"
 
 #: app/main.cpp:30 app/qml/Main.qml:23 app/qml/Main.qml:96
-#, fuzzy, kde-format
-#| msgid "PlankPlayer"
+#, kde-format
 msgid "Plank Player"
-msgstr "PlankPlayer"
+msgstr "Plank Player"
 
 #: app/main.cpp:32
 #, kde-format
 msgid "Play videos and music on the big screen"
-msgstr ""
+msgstr "Atskaņojiet video un mūziku lielajā ekrānā"
 
 #: app/main.cpp:34
 #, kde-format
 msgid "© 2021–2026 KDE Community"
-msgstr ""
+msgstr "© 2021–2026 KDE kopiena"
 
 #: app/main.cpp:35
 #, kde-format
 msgid "Aditya Mehra"
-msgstr ""
+msgstr "Aditya Mehra"
 
 #: app/main.cpp:36
 #, kde-format
 msgid "Devin Lin"
-msgstr ""
+msgstr "Devin Lin"
 
 #: app/main.cpp:44
 #, kde-format
 msgid "Video or audio file to play"
-msgstr ""
+msgstr "Atskaņojamā video vai audio datne"
 
 #: app/qml/components/Breadcrumbs.qml:85
 #, kde-format
 msgctxt "@action:button"
 msgid "%1, choose location"
-msgstr ""
+msgstr "%1, izvēlēties vietu"
 
 #: app/qml/components/FileCard.qml:25
 #, kde-format
 msgid "Folder"
-msgstr ""
+msgstr "Mape"
 
 #: app/qml/components/FileCard.qml:25
 #, kde-format
 msgctxt "@info file type and size"
 msgid "%1 · %2"
-msgstr ""
+msgstr "%1 · %2"
 
 #: app/qml/components/LocationsDialog.qml:40
 #, kde-format
 msgctxt "@title:window"
 msgid "Go to Folder"
-msgstr ""
+msgstr "Doties uz mapi"
 
 #: app/qml/components/LocationsDialog.qml:40
 #, kde-format
 msgctxt "@title:window"
 msgid "Locations"
-msgstr ""
+msgstr "Vietas"
 
 #: app/qml/components/LocationsDialog.qml:86
 #, kde-format
 msgid "Type a folder…"
-msgstr ""
+msgstr "Ierakstiet mapi…"
 
 #: app/qml/components/LocationsDialog.qml:114
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Such as ~/Videos"
-msgstr ""
+msgstr "Piemēram, ~/Videos"
 
 #: app/qml/components/LocationsDialog.qml:139
 #, kde-format
 msgid "There's no folder at %1"
-msgstr ""
+msgstr "Ceļā %1 nav mapes"
 
 #: app/qml/components/PlaybackOptionsDrawer.qml:45
 #, kde-format
 msgctxt "@item track title and language"
 msgid "%1 (%2)"
-msgstr ""
+msgstr "%1 (%2)"
 
 #: app/qml/components/PlaybackOptionsDrawer.qml:47
 #, kde-format
 msgctxt "@item numbered track"
 msgid "Track %1"
-msgstr ""
+msgstr "%1. celiņš"
 
 #: app/qml/components/PlaybackOptionsDrawer.qml:56
 #, kde-format
 msgctxt "@item no subtitles"
 msgid "Off"
-msgstr ""
+msgstr "Izslēgti"
 
 #: app/qml/components/PlaybackOptionsDrawer.qml:61
 #, kde-format
 msgctxt "@item playback speed"
 msgid "Normal"
-msgstr ""
+msgstr "Normāls"
 
 #: app/qml/components/PlaybackOptionsDrawer.qml:61
 #, kde-format
 msgctxt "@item playback speed"
 msgid "%1×"
-msgstr ""
+msgstr "%1×"
 
 #: app/qml/components/PlaybackOptionsDrawer.qml:66
 #, kde-format
 msgctxt "@item video fill mode"
 msgid "Fit to screen"
-msgstr ""
+msgstr "Ietilpināt ekrānā"
 
 #: app/qml/components/PlaybackOptionsDrawer.qml:67
 #, kde-format
 msgctxt "@item video fill mode"
 msgid "Fill screen"
-msgstr ""
+msgstr "Aizpildīt ekrānu"
 
 #: app/qml/components/PlaybackOptionsDrawer.qml:68
 #, kde-format
 msgctxt "@item video fill mode"
 msgid "Stretch"
-msgstr ""
+msgstr "Izstiept"
 
 #: app/qml/components/PlaybackOptionsDrawer.qml:125 app/qml/PlayerPage.qml:247
 #, kde-format
 msgid "Audio track"
-msgstr ""
+msgstr "Audio celiņš"
 
 #: app/qml/components/PlaybackOptionsDrawer.qml:126 app/qml/PlayerPage.qml:253
 #, kde-format
 msgid "Subtitles"
-msgstr ""
+msgstr "Subtitri"
 
 #: app/qml/components/PlaybackOptionsDrawer.qml:127 app/qml/PlayerPage.qml:259
 #, kde-format
 msgid "Playback speed"
-msgstr ""
+msgstr "Atskaņošanas ātrums"
 
 #: app/qml/components/PlaybackOptionsDrawer.qml:128 app/qml/PlayerPage.qml:264
 #, kde-format
 msgid "Picture"
-msgstr ""
+msgstr "Attēls"
 
 #: app/qml/HomePage.qml:19 app/qml/LibraryPage.qml:22
 #: app/qml/LibraryPage.qml:31
 #, kde-format
 msgid "Videos"
-msgstr ""
+msgstr "Video"
 
 #: app/qml/HomePage.qml:20 app/qml/LibraryPage.qml:23
 #: app/qml/LibraryPage.qml:32
 #, kde-format
 msgid "Music"
-msgstr ""
+msgstr "Mūzika"
 
 #: app/qml/HomePage.qml:21 app/qml/LibraryPage.qml:24
 #, kde-format
 msgid "Downloads"
-msgstr ""
+msgstr "Lejupielādes"
 
 #: app/qml/HomePage.qml:22 app/qml/LibraryPage.qml:25 app/qml/Main.qml:51
 #, kde-format
 msgid "Home"
-msgstr ""
+msgstr "Sākums"
 
 #: app/qml/HomePage.qml:71 app/qml/HomePage.qml:103
 #, kde-format
 msgid "Continue watching"
-msgstr ""
+msgstr "Turpināt skatīties"
 
 #: app/qml/HomePage.qml:71
 #, kde-format
 msgid "Welcome"
-msgstr ""
+msgstr "Laipni lūdzam"
 
 #: app/qml/HomePage.qml:72
 #, kde-format
 msgid "Play your media"
-msgstr ""
+msgstr "Atskaņojiet savu multividi"
 
 #: app/qml/HomePage.qml:77 app/qml/HomePage.qml:195
 #, kde-format
 msgid "Resume"
-msgstr ""
+msgstr "Turpināt"
 
 #: app/qml/HomePage.qml:77
 #, kde-format
 msgid "Browse videos"
-msgstr ""
+msgstr "Pārlūkot video"
 
 #: app/qml/HomePage.qml:88 app/qml/HomePage.qml:201
 #, kde-format
 msgid "Start over"
-msgstr ""
+msgstr "Sākt no sākuma"
 
 #: app/qml/HomePage.qml:88
 #, kde-format
 msgid "Browse music"
-msgstr ""
+msgstr "Pārlūkot mūziku"
 
 #: app/qml/HomePage.qml:132
 #, kde-format
 msgid "Recently played"
-msgstr ""
+msgstr "Nesen atskaņotie"
 
 #: app/qml/HomePage.qml:161
 #, kde-format
 msgid "Folders"
-msgstr ""
+msgstr "Mapes"
 
 #: app/qml/HomePage.qml:195
 #, kde-format
 msgid "Play"
-msgstr ""
+msgstr "Atskaņot"
 
 #: app/qml/HomePage.qml:206
 #, kde-format
 msgid "Remove from history"
-msgstr ""
+msgstr "Izņemt no vēstures"
 
 #: app/qml/LibraryPage.qml:26
 #, kde-format
 msgid "Computer"
-msgstr ""
+msgstr "Dators"
 
 #: app/qml/LibraryPage.qml:30
 #, kde-format
 msgid "All"
-msgstr ""
+msgstr "Visi"
 
 #: app/qml/LibraryPage.qml:207
 #, kde-format
 msgid "Nothing to play here"
-msgstr ""
+msgstr "Šeit nav ko atskaņot"
 
 #: app/qml/LibraryPage.qml:208
 #, kde-format
 msgid "Videos, music and folders in %1 will appear here."
-msgstr ""
+msgstr "Šeit parādīsies video, mūzika un mapes no %1."
 
 #: app/qml/LibraryPage.qml:210
 #, kde-format
 msgid "Go up"
-msgstr ""
+msgstr "Uz augšu"
 
 #: app/qml/Main.qml:57
 #, kde-format
 msgid "Library"
-msgstr ""
+msgstr "Bibliotēka"
 
 #: app/qml/Main.qml:62
 #, kde-format
 msgid "Settings"
-msgstr ""
+msgstr "Iestatījumi"
 
 #: app/qml/MediaFiles.qml:80
 #, kde-format
 msgctxt "@info bytes"
 msgid "B"
-msgstr ""
+msgstr "B"
 
 #: app/qml/MediaFiles.qml:80
 #, kde-format
 msgctxt "@info kilobytes"
 msgid "KB"
-msgstr ""
+msgstr "KB"
 
 #: app/qml/MediaFiles.qml:80
 #, kde-format
 msgctxt "@info megabytes"
 msgid "MB"
-msgstr ""
+msgstr "MB"
 
 #: app/qml/MediaFiles.qml:80
 #, kde-format
 msgctxt "@info gigabytes"
 msgid "GB"
-msgstr ""
+msgstr "GB"
 
 #: app/qml/MediaFiles.qml:87
 #, kde-format
 msgctxt "@info file size, e.g. 1.2 GB"
 msgid "%1 %2"
-msgstr ""
+msgstr "%1 %2"
 
 #: app/qml/MediaFiles.qml:92
 #, kde-format
 msgctxt "@info time left to watch"
 msgid "%1 min left"
 msgid_plural "%1 min left"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Atlikusi %1 min"
+msgstr[1] "Atlikušas %1 min"
+msgstr[2] "Atlikušas %1 min"
 
 #: app/qml/PlayerPage.qml:112
 #, kde-format
 msgid "Resuming from %1"
-msgstr ""
+msgstr "Turpina no %1"
 
 #: app/qml/PlayerPage.qml:162
 #, kde-format
 msgctxt "@info song title and artist"
 msgid "%1 — %2"
-msgstr ""
+msgstr "%1 — %2"
 
 #: app/qml/PlayerPage.qml:189
 #, kde-format
 msgid "This file can't be played"
-msgstr ""
+msgstr "Šo datni nevar atskaņot"
 
 #: app/qml/PlayerPage.qml:192
 #, kde-format
 msgid "Play next"
-msgstr ""
+msgstr "Atskaņot nākamo"
 
 #: app/qml/PlayerPage.qml:192
 #, kde-format
 msgid "Go back"
-msgstr ""
+msgstr "Atpakaļ"
 
 #: app/qml/PlayerPage.qml:209
 #, kde-format
 msgctxt "@info position in the play queue"
 msgid "%1 of %2"
-msgstr ""
+msgstr "%1 no %2"
 
 #: app/qml/PlayerPage.qml:218
 #, kde-format
 msgctxt "@info video height, such as 1080p"
 msgid "%1p"
-msgstr ""
+msgstr "%1p"
 
 #: app/qml/PlayerPage.qml:222
 #, kde-format
 msgctxt "@info playback speed"
 msgid "%1×"
-msgstr ""
+msgstr "%1×"
 
 #: app/qml/SettingsPage.qml:23
 #, kde-format
 msgctxt "@title"
 msgid "General"
-msgstr ""
+msgstr "Vispārīgi"
 
 #: app/qml/SettingsPage.qml:37
 #, kde-format
 msgctxt "@title"
 msgid "History"
-msgstr ""
+msgstr "Vēsture"
 
 #: app/qml/SettingsPage.qml:44
 #, kde-format
 msgid "Save watch history"
-msgstr ""
+msgstr "Saglabāt skatīšanās vēsturi"
 
 #: app/qml/SettingsPage.qml:55
 #, kde-format
 msgid "Clear watch history"
-msgstr ""
+msgstr "Notīrīt skatīšanās vēsturi"
 
 #: app/qml/SettingsPage.qml:65
 #, kde-format
 msgid "Clear watch history?"
-msgstr ""
+msgstr "Vai notīrīt skatīšanās vēsturi?"
 
 #: app/qml/SettingsPage.qml:78
 #, kde-format
 msgid "Your recently watched media and playback positions will be cleared."
-msgstr ""
+msgstr "Jūsu nesen skatītā multivide un atskaņošanas pozīcijas tiks notīrītas."
 
 #: app/qml/SettingsPage.qml:85
 #, kde-format
 msgid "Clear"
-msgstr ""
+msgstr "Notīrīt"
 
 #~ msgid "Press 'esc' or the [←] Back button to close"
 #~ msgstr "Spiediet „esc“ vai [←] atpakaļ bultiņu, lai aizvērtu"
